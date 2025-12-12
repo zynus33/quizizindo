@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Bahasa Indonesia Kelas 8</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Login Page -->
+    <div id="loginPage" class="page active">
+        <div class="login-container">
+            <div class="login-card">
+                <div class="logo">📚</div>
+                <h1>Kuis Bahasa Indonesia</h1>
+                <p class="subtitle">Kelas 8</p>
+                <input type="text" id="accessCode" placeholder="Masukkan kode akses" maxlength="10">
+                <button id="loginBtn" class="btn-primary">Mulai</button>
+                <p class="hint">Kode: ZEN123</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quiz Page -->
+    <div id="quizPage" class="page">
+        <div class="quiz-header">
+            <div class="header-left">
+                <div class="trophy-icon">🏆</div>
+                <span class="rank">1st</span>
+            </div>
+            <div class="score-display">
+                <span class="score-label">Skor:</span>
+                <span id="currentScore">0</span>
+            </div>
+            <button id="muteBtn" class="mute-btn">🔊</button>
+        </div>
+
+        <div class="quiz-container">
+            <div class="question-counter">
+                <span id="questionNumber">1</span>/40
+            </div>
+            <div class="question-card">
+                <h2 id="questionText" class="question-text"></h2>
+            </div>
+            <div id="optionsContainer" class="options-container"></div>
+        </div>
+    </div>
+
+    <!-- Result Page -->
+    <div id="resultPage" class="page">
+        <div class="result-container">
+            <div class="result-card">
+                <div class="result-icon">🎉</div>
+                <h1>Kuis Selesai!</h1>
+                <div class="final-score">
+                    <p>Skor Akhir</p>
+                    <h2 id="finalScore">0</h2>
+                    <p class="score-max">dari 400</p>
+                </div>
+                <div class="result-stats">
+                    <div class="stat">
+                        <span class="stat-value" id="correctCount">0</span>
+                        <span class="stat-label">Benar</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="wrongCount">0</span>
+                        <span class="stat-label">Salah</span>
+                    </div>
+                </div>
+                <button id="restartBtn" class="btn-primary">Main Lagi</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Created by Zen • 2025
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
